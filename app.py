@@ -15,7 +15,7 @@ col1, col2 = st.columns(2)
 with col1:
     st.metric("Vendas Totais", "€ 98.000", "+3%")
 with col2:
-    st.metric("Clientes Ativos", "1.200", "-2%"")
+    st.metric("Clientes Ativos", "1.200", "-2%")
 
 st.line_chart({"Vendas": [200, 300, 250, 400, 380, 420]})
 
